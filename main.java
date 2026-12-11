@@ -1,8 +1,10 @@
-public class main {
+public class main{
     public static void main(String[] args) {
-        int number = 10;
-        double result = number;
+        int i = 1;
 
-        System.out.println("Result: " + result);
+        while (i<=5) {
+            System.err.println("Hello Java");
+        }
     }
 }
+
